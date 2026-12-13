@@ -28,6 +28,7 @@ app.get('/', authCtrl.home)
 
 app.get('/auth/signup', authCtrl.showSignUpForm)
 app.post('/auth/signup', authCtrl.signUp)
+app.get('/auth/signin', authCtrl.showSignInForm)
 
 
 
